@@ -1,5 +1,4 @@
 # Valhalla | Auditoría de software
-# Valhalla | Auditoría de software
 
 Landing page desarrollada para la prueba técnica Frontend Coder Junior de RIWI. Valhalla es una startup dedicada a la auditoría de calidad y seguridad del software de pequeñas y medianas empresas latinoamericanas.
 
